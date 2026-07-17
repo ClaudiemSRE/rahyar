@@ -278,7 +278,31 @@
 
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; });
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('sw.js').catch(() => { });
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      // بررسی دوره‌ای نسخه جدید + اعلان به‌روزرسانی
+      setInterval(() => reg.update().catch(() => { }), 30 * 60 * 1000);
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'activated' && navigator.serviceWorker.controller) {
+            const bar = h('div', {
+              style: {
+                position: 'fixed', insetInline: '14px', zIndex: 'var(--z-toast)',
+                bottom: 'calc(var(--nav-h) + var(--safe-b) + 24px)',
+                display: 'flex', alignItems: 'center', gap: '10px',
+                background: 'var(--surface-solid)', border: '1px solid var(--border)',
+                borderRadius: '18px', padding: '12px 16px', boxShadow: 'var(--shadow-lg)',
+              }
+            },
+              icon('sparkles', 20),
+              h('div', { class: 'small grow' }, h('b', null, 'نسخه جدید رهیار رسید!')),
+              h('button', { class: 'btn btn-primary btn-sm', onclick: () => location.reload() }, 'نوسازی'));
+            document.body.append(bar);
+          }
+        });
+      });
+    }).catch(() => { });
   }
 
   App.go('home');

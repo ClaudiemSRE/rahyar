@@ -1,5 +1,5 @@
 /* رهیار — سرویس‌ورکر: کارکرد کامل آفلاین */
-const CACHE = 'rahyar-v3';
+const CACHE = 'rahyar-v4';
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './icon.svg',
   './icon-192.png', './icon-512.png',
