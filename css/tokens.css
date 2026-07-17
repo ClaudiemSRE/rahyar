@@ -1,0 +1,104 @@
+/* رهیار — توکن‌های طراحی (تیره پیش‌فرض) */
+:root {
+  /* رنگ‌های پایه */
+  --bg: #0a0d1c;
+  --bg-2: #0e1226;
+  --surface: rgba(148, 163, 255, 0.055);
+  --surface-2: rgba(148, 163, 255, 0.10);
+  --surface-solid: #141936;
+  --border: rgba(148, 163, 255, 0.14);
+  --border-strong: rgba(148, 163, 255, 0.26);
+
+  --text: #eef0ff;
+  --text-2: #a6acce;
+  --text-3: #6f7598;
+
+  --primary: #8b7cf8;
+  --primary-2: #6d5ce6;
+  --on-primary: #ffffff;
+  --primary-soft: rgba(139, 124, 248, 0.16);
+
+  --accent: #f5b759;
+  --accent-soft: rgba(245, 183, 89, 0.14);
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.14);
+  --danger: #fb7185;
+  --danger-soft: rgba(251, 113, 133, 0.14);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.14);
+
+  --ring-track: rgba(148, 163, 255, 0.15);
+  --scrim: rgba(4, 6, 16, 0.62);
+  --glow-1: rgba(109, 92, 230, 0.35);
+  --glow-2: rgba(56, 189, 248, 0.18);
+
+  /* شعاع و سایه */
+  --r-sm: 10px;
+  --r: 16px;
+  --r-lg: 22px;
+  --r-full: 999px;
+  --shadow: 0 8px 28px rgba(3, 5, 18, 0.45);
+  --shadow-lg: 0 18px 50px rgba(3, 5, 18, 0.6);
+  --blur: saturate(1.5) blur(18px);
+
+  /* تایپوگرافی */
+  --font: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+  --fs-xs: 11.5px;
+  --fs-sm: 13px;
+  --fs: 15px;
+  --fs-md: 16.5px;
+  --fs-lg: 19px;
+  --fs-xl: 23px;
+  --fs-2xl: 28px;
+
+  /* لایه‌ها */
+  --z-nav: 40;
+  --z-fab: 45;
+  --z-sheet: 100;
+  --z-toast: 120;
+
+  /* ایمن‌سازی ناحیه */
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+  --nav-h: 64px;
+
+  --dur: 220ms;
+  --ease: cubic-bezier(.32,.72,.32,1);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #eef0fa;
+  --bg-2: #f7f8ff;
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-2: rgba(255, 255, 255, 0.95);
+  --surface-solid: #ffffff;
+  --border: rgba(72, 84, 160, 0.14);
+  --border-strong: rgba(72, 84, 160, 0.28);
+
+  --text: #191c30;
+  --text-2: #4d5374;
+  --text-3: #8a90b0;
+
+  --primary: #6d5ce6;
+  --primary-2: #5a49d6;
+  --primary-soft: rgba(109, 92, 230, 0.12);
+
+  --accent: #d99a2b;
+  --accent-soft: rgba(217, 154, 43, 0.13);
+  --success: #16a34a;
+  --success-soft: rgba(22, 163, 74, 0.12);
+  --danger: #e11d48;
+  --danger-soft: rgba(225, 29, 72, 0.10);
+  --info: #0284c7;
+  --info-soft: rgba(2, 132, 199, 0.10);
+
+  --ring-track: rgba(72, 84, 160, 0.14);
+  --scrim: rgba(28, 32, 64, 0.42);
+  --glow-1: rgba(139, 124, 248, 0.28);
+  --glow-2: rgba(56, 189, 248, 0.16);
+
+  --shadow: 0 8px 26px rgba(52, 60, 120, 0.12);
+  --shadow-lg: 0 18px 46px rgba(52, 60, 120, 0.18);
+  color-scheme: light;
+}
